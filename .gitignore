@@ -1,0 +1,36 @@
+.emacs.desktop*
+ARCHIVE/
+# Django
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+*.sqlite3
+db.sqlite3
+local_settings.py
+*.log
+
+# Virtual environment
+venv/
+env/
+.venv/
+ENV/
+
+# IDE / Editor
+.idea/
+.vscode/
+*.sublime-*
+*.swp
+*~
+
+# Migrations (optional — most people DO commit them, but some prefer not)
+# timestamp/migrations/__pycache__/
+# timestamp/migrations/*.pyc
+
+# Media / static files in development
+media/
+staticfiles/
+
+# Other junk
+.DS_Store
+Thumbs.db
